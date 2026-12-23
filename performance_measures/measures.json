@@ -1,422 +1,509 @@
 {
   "@context": {
-    "@vocab": "http://schema.org/",
-    "slowmo": "http://example.com/slowmo#",
-    "csvw": "http://www.w3.org/ns/csvw#",
-    "dc": "http://purl.org/dc/terms/",
-    "PSDO": "http://purl.obolibrary.org/obo/",
-    "slowmo:Measure": "http://example.com/slowmo#Measure",
-    "slowmo:IsAboutPerformer": "http://example.com/slowmo#IsAboutPerformer",
-    "slowmo:ColumnUse": "http://example.com/slowmo#ColumnUse",
-    "slowmo:IsAboutTemplate": "http://example.com/slowmo#IsAboutTemplate",
-    "slowmo:spek": "http://example.com/slowmo#spek",
-    "slowmo:IsAboutCausalPathway": "http://example.com/slowmo#IsAboutCausalPathway",
-    "slowmo:IsAboutOrganization": "http://example.com/slowmo#IsAboutOrganization",
-    "slowmo:IsAboutMeasure": "http://example.com/slowmo#IsAboutMeasure",
-    "slowmo:InputTable": "http://example.com/slowmo#InputTable",
-    "slowmo:WithComparator": "http://example.com/slowmo#WithComparator",
-    "has_part": "http://purl.obolibrary.org/obo/bfo#BFO_0000051",
-    "has_disposition": "http://purl.obolibrary.org/obo/RO_0000091",
-    "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000034"
+    "fhir": "http://hl7.org/fhir/",
+    "Measure": "fhir:Measure",
+    "identifier": "fhir:Measure.identifier",
+    "name": "fhir:Measure.name",
+    "title": "fhir:Measure.title",
+    "group": "fhir:Measure.group",
+    "type": "fhir:Measure.group.type",
+    "improvementNotation": "fhir:Measure.group.improvementNotation"
   },
-  "@id": "http://example.com/app#display-lab",
-  "@type": "http://example.com/slowmo#spek",
-  "slowmo:IsAboutOrganization": {
-    "@type": "Organization",
-    "address": {
-      "@type": "PostalAddress",
-      "addressCountry": "USA",
-      "addressRegion": "MI",
-      "streetAddress": "DLHS, 1161 NIB, 300 N Ingalls St.",
-      "postalCode": "48109",
-      "name": "DisplayLab"
-    }
-  },
-  "slowmo:IsAboutMeasure": [
+  "@graph": [
     {
       "@id": "_:ABX01",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "ABX-01-OB: Antibiotic Timing for Cesarean Delivery",
+      "@type": "Measure",
       "identifier": "ABX01",
-      "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "ABX01",
+      "title": "ABX-01-OB: Antibiotic Timing for Cesarean Delivery",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:ABX02",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "ABX-02-C: Antibiotic Timing, Open Cardiac",
+      "@type": "Measure",
       "identifier": "ABX02",
-      "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "ABX02",
+      "title": "ABX-02-C: Antibiotic Timing, Open Cardiac",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:ABX03",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "ABX-03-C: Antibiotic Re-dosing, Open Cardiac",
+      "@type": "Measure",
       "identifier": "ABX03",
-      "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "ABX03",
+      "title": "ABX-03-C: Antibiotic Re-dosing, Open Cardiac",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:BRAIN01",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "BRAIN-01: Benzodiazepine use in the geriatric population",
+      "@type": "Measure",
       "identifier": "BRAIN01",
-      "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "BRAIN01",
+      "title": "BRAIN-01: Benzodiazepine use in the geriatric population",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:BP01",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "BP-01: Low MAP Prevention < 55 (20 minutes)",
+      "@type": "Measure",
       "identifier": "BP01",
-      "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "BP01",
+      "title": "BP-01: Low MAP Prevention < 55 (20 minutes)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:BP02",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "BP-02: Avoiding Monitoring Gaps",
+      "@type": "Measure",
       "identifier": "BP02",
-      "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "BP02",
+      "title": "BP-02: Avoiding Monitoring Gaps",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:BP03",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "BP-03: Low MAP Prevention < 65 (15 minutes)",
+      "@type": "Measure",
       "identifier": "BP03",
-      "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "BP03",
+      "title": "BP-03: Low MAP Prevention < 65 (15 minutes)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:BP04",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "BP-04-OB: SBP < 90 in Cesarean Deliveries",
+      "@type": "Measure",
       "identifier": "BP04",
-      "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "BP04",
+      "title": "BP-04-OB: SBP < 90 in Cesarean Deliveries",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:BP05",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "BP-05: Low MAP Avoidance < 55, Induction",
+      "@type": "Measure",
       "identifier": "BP05",
-      "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "BP05",
+      "title": "BP-05: Low MAP Avoidance < 55, Induction",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:BP06",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "BP-06: Low MAP Prevention < 55 (10 minutes)",
+      "@type": "Measure",
       "identifier": "BP06",
-      "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "BP06",
+      "title": "BP-06: Low MAP Prevention < 55 (10 minutes)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:FLUID01",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "FLUID-01-C: Minimizing Colloid Use, Cardiac",
+      "@type": "Measure",
       "identifier": "FLUID01",
-      "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "FLUID01",
+      "title": "FLUID-01-C: Minimizing Colloid Use, Cardiac",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
-      "@id": "_:FLUID01NC",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "FLUID-01-NC: Minimizing Colloid Use, Non-Cardiac",
+      "@id": "_:FLUID01_NC",
+      "@type": "Measure",
       "identifier": "FLUID01_NC",
-      "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "FLUID01_NC",
+      "title": "FLUID-01-NC: Minimizing Colloid Use, Non-Cardiac",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:FLUID02",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "FLUID-02-NC: Minimizing Colloid Use, Pediatrics (Non-Cardiac)",
+      "@type": "Measure",
       "identifier": "FLUID02",
-      "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "FLUID02",
+      "title": "FLUID-02-NC: Minimizing Colloid Use, Pediatrics (Non-Cardiac)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:FLUID02_C",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "FLUID-02-Peds-C: Minimizing Colloid Use, Pediatrics (Cardiac)",
+      "@type": "Measure",
       "identifier": "FLUID02_C",
-      "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "FLUID02_C",
+      "title": "FLUID-02-Peds-C: Minimizing Colloid Use, Pediatrics (Cardiac)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:GLU01",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "GLU-01: Hyperglycemia Management, Intraop (>200mg/dL)",
+      "@type": "Measure",
       "identifier": "GLU01",
-      "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "GLU01",
+      "title": "GLU-01: Hyperglycemia Management, Intraop (>200mg/dL)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:GLU02",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "GLU-02: Hypoglycemia Management, Intraop (<60 mg/dL)",
+      "@type": "Measure",
       "identifier": "GLU02",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "GLU02",
+      "title": "GLU-02: Hypoglycemia Management, Intraop (<60 mg/dL)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:GLU03",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "GLU-03: Hyperglycemia Management, Periop (>200 mg/dL)",
+      "@type": "Measure",
       "identifier": "GLU03",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "GLU03",
+      "title": "GLU-03: Hyperglycemia Management, Periop (>200 mg/dL)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:GLU04",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "GLU-04: Hypoglycemia Management, Periop (<60 mg/dL)",
+      "@type": "Measure",
       "identifier": "GLU04",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "GLU04",
+      "title": "GLU-04: Hypoglycemia Management, Periop (<60 mg/dL)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:GLU05",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "GLU-05: Hyperglycemia Treatment, Periop (>200 mg/dL)",
+      "@type": "Measure",
       "identifier": "GLU05",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "GLU05",
+      "title": "GLU-05: Hyperglycemia Treatment, Periop (>200 mg/dL)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:GLU06",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "GLU-06-C: Hyperglycemia Management, Open Cardiac (>180 mg/dL)",
+      "@type": "Measure",
       "identifier": "GLU06",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "GLU06",
+      "title": "GLU-06-C: Hyperglycemia Management, Open Cardiac (>180 mg/dL)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:GLU08",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "GLU-08-C: Hyperglycemia Treatment, Open Cardiac (>180mg/dL)",
+      "@type": "Measure",
       "identifier": "GLU08",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "GLU08",
+      "title": "GLU-08-C: Hyperglycemia Treatment, Open Cardiac (>180mg/dL)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:GLU09",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "GLU-09: Hyperglycemia Management, Intraop (>180mg/dL)",
+      "@type": "Measure",
       "identifier": "GLU09",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "GLU09",
+      "title": "GLU-09: Hyperglycemia Management, Intraop (>180mg/dL)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:GLU10",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "GLU-10: Hyperglycemia Management, Periop (>180mg/dL)",
+      "@type": "Measure",
       "identifier": "GLU10",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "GLU10",
+      "title": "GLU-10: Hyperglycemia Management, Periop (>180mg/dL)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:GLU11",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "GLU-11: Hyperglycemia Treatment, Periop (>180 mg/dL)",
+      "@type": "Measure",
       "identifier": "GLU11",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "GLU11",
+      "title": "GLU-11: Hyperglycemia Treatment, Periop (>180 mg/dL)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:GLU12",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "GLU-12: Hypoglycemia Management, Intraop (<70mg/dL)",
+      "@type": "Measure",
       "identifier": "GLU12",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "GLU12",
+      "title": "GLU-12: Hypoglycemia Management, Intraop (<70mg/dL)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:GLU13",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "GLU-13: Hypoglycemia Management, Periop (<70mg/dL)",
+      "@type": "Measure",
       "identifier": "GLU13",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "GLU13",
+      "title": "GLU-13: Hypoglycemia Management, Periop (<70mg/dL)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:NMB01",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "NMB-01: Train of Four Taken",
+      "@type": "Measure",
       "identifier": "NMB01",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "NMB01",
+      "title": "NMB-01: Train of Four Taken",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:NMB02",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "NMB-02: Reversal Administered",
+      "@type": "Measure",
       "identifier": "NMB02",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "NMB02",
+      "title": "NMB-02: Reversal Administered",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:NMB03",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "NMB-03-Peds: NMB Dosing, Pediatrics",
+      "@type": "Measure",
       "identifier": "NMB03",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "NMB03",
+      "title": "NMB-03-Peds: NMB Dosing, Pediatrics",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:OPIOID",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "OPIOID: Opioid Equivalency",
+      "@type": "Measure",
       "identifier": "OPIOID",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "OPIOID",
+      "title": "OPIOID: Opioid Equivalency",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:PAIN01",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "PAIN-01-Peds: Multimodal Analgesia, Pediatrics",
+      "@type": "Measure",
       "identifier": "PAIN01",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "PAIN01",
+      "title": "PAIN-01-Peds: Multimodal Analgesia, Pediatrics",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:PAIN02",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "PAIN-02: Multimodal Analgesia",
+      "@type": "Measure",
       "identifier": "PAIN02",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "PAIN02",
+      "title": "PAIN-02: Multimodal Analgesia",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:PONV01",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "PONV-01: PONV Prophylaxis: Adults (Old)",
+      "@type": "Measure",
       "identifier": "PONV01",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "PONV01",
+      "title": "PONV-01: PONV Prophylaxis: Adults (Old)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:PONV04",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "PONV-04-Peds: PONV Prophylaxis: Pediatrics",
+      "@type": "Measure",
       "identifier": "PONV04",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "PONV04",
+      "title": "PONV-04-Peds: PONV Prophylaxis: Pediatrics",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:PONV05",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "PONV-05: PONV Prophylaxis: Adults",
+      "@type": "Measure",
       "identifier": "PONV05",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "PONV05",
+      "title": "PONV-05: PONV Prophylaxis: Adults",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:PUL01",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "PUL-01: Protective Tidal Volume, 10 mL/kg PBW",
+      "@type": "Measure",
       "identifier": "PUL01",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "PUL01",
+      "title": "PUL-01: Protective Tidal Volume, 10 mL/kg PBW",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:PUL02",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "PUL-02: Protective Tidal Volume, 8 mL/kg PBW",
+      "@type": "Measure",
       "identifier": "PUL02",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "PUL02",
+      "title": "PUL-02: Protective Tidal Volume, 8 mL/kg PBW",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:PUL03",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "PUL-03: Administration of PEEP",
+      "@type": "Measure",
       "identifier": "PUL03",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "PUL03",
+      "title": "PUL-03: Administration of PEEP",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:SMOK01",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "SMOK-01: Smoking Tobacco Status Documentation",
+      "@type": "Measure",
       "identifier": "SMOK01",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "SMOK01",
+      "title": "SMOK-01: Smoking Tobacco Status Documentation",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:SMOK02",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "SMOK-02: Smoking Tobacco Cessation Intervention",
+      "@type": "Measure",
       "identifier": "SMOK02",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "SMOK02",
+      "title": "SMOK-02: Smoking Tobacco Cessation Intervention",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:SUS01",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "SUS-01: Fresh Gas Flow, less than or equal to 3L/min",
+      "@type": "Measure",
       "identifier": "SUS01",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "SUS01",
+      "title": "SUS-01: Fresh Gas Flow, less than or equal to 3L/min",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:SUS02",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "SUS-02: Global Warming Footprint, Maintenance",
+      "@type": "Measure",
       "identifier": "SUS02",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "SUS02",
+      "title": "SUS-02: Global Warming Footprint, Maintenance",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:SUS03",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "SUS-03: Global Warming Footprint, Induction",
+      "@type": "Measure",
       "identifier": "SUS03",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "SUS03",
+      "title": "SUS-03: Global Warming Footprint, Induction",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:SUS04",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "SUS-04: Fresh Gas Flow, less than or equal to 2L/min",
+      "@type": "Measure",
       "identifier": "SUS04",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "SUS04",
+      "title": "SUS-04: Fresh Gas Flow, less than or equal to 2L/min",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:SUS05",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "SUS-05-Peds: Nitrous Avoided, Induction",
+      "@type": "Measure",
       "identifier": "SUS05",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "SUS05",
+      "title": "SUS-05-Peds: Nitrous Avoided, Induction",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:SUS06",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "SUS-06-Peds: Low Fresh Gas Flow, Pediatric Induction",
+      "@type": "Measure",
       "identifier": "SUS06",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "SUS06",
+      "title": "SUS-06-Peds: Low Fresh Gas Flow, Pediatric Induction",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:SUS07",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "SUS-07: Nitrous Oxide Avoided",
+      "@type": "Measure",
       "identifier": "SUS07",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "SUS07",
+      "title": "SUS-07: Nitrous Oxide Avoided",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:TEMP01",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "TEMP-01: Thermoregulation Vigilance - Active Warming",
+      "@type": "Measure",
       "identifier": "TEMP01",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "TEMP01",
+      "title": "TEMP-01: Thermoregulation Vigilance - Active Warming",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:TEMP02",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "TEMP-02: Thermoregulation Monitoring - Core Temperature",
+      "@type": "Measure",
       "identifier": "TEMP02",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "TEMP02",
+      "title": "TEMP-02: Thermoregulation Monitoring - Core Temperature",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:TEMP04",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "TEMP-04-Peds: Intraoperative Normothermia, Pediatrics",
+      "@type": "Measure",
       "identifier": "TEMP04",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "TEMP04",
+      "title": "TEMP-04-Peds: Intraoperative Normothermia, Pediatrics",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:TOC01",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "TOC-01: Transfer of Care- Intraoperative",
+      "@type": "Measure",
       "identifier": "TOC01",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "TOC01",
+      "title": "TOC-01: Transfer of Care- Intraoperative",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:TOC02",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "TOC-02: Transfer of Care to PACU (Postop)",
+      "@type": "Measure",
       "identifier": "TOC02",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "TOC02",
+      "title": "TOC-02: Transfer of Care to PACU (Postop)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:TOC03",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "TOC-03: Transfer of Care to ICU (Postop)",
+      "@type": "Measure",
       "identifier": "TOC03",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "TOC03",
+      "title": "TOC-03: Transfer of Care to ICU (Postop)",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:TRAN01",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "TRAN-01: Transfusion Management Vigilance",
+      "@type": "Measure",
       "identifier": "TRAN01",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "TRAN01",
+      "title": "TRAN-01: Transfusion Management Vigilance",
+      "type": "process",
+      "improvementNotation": "increase"
     },
     {
       "@id": "_:TRAN03",
-      "@type": "http://purl.obolibrary.org/obo/PSDO_0000102",
-      "dc:title": "TRAN-03-Peds: Transfusion Vigilance, Pediatrics",
+      "@type": "Measure",
       "identifier": "TRAN03",
-        "has_desired_direction": "http://purl.obolibrary.org/obo/PSDO_0000039"
+      "name": "TRAN03",
+      "title": "TRAN-03-Peds: Transfusion Vigilance, Pediatrics",
+      "type": "process",
+      "improvementNotation": "increase"
     }
   ]
 }
